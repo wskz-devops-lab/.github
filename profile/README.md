@@ -35,11 +35,12 @@ Ekosystem koła podzielony jest na dedykowane repozytoria zadaniowe:
 | Repozytorium | Widoczność | Opis merytoryczny |
 | :--- | :---: | :--- |
 | **[`strona-kola`](https://github.com/wskz-devops-lab/strona-kola)** | Publiczne | Oficjalny portal internetowy koła naukowego ([wskz-devops-lab.github.io/strona-kola](https://wskz-devops-lab.github.io/strona-kola/)). |
-| **[`materialy-dydaktyczne`](https://github.com/wskz-devops-lab/materialy-dydaktyczne)** | Publiczne | Dokumentacja techniczna w modelu Docs-as-Code ([MkDocs](https://wskz-devops-lab.github.io/materialy-dydaktyczne/)) — instrukcje wdrożeniowe i katalog 16 projektów laboratoryjnych. |
-| **[`architektura-proxmox`](https://github.com/wskz-devops-lab/architektura-proxmox)** | Publiczne | Uniwersalna architektura wirtualizacji, klastrów i laboratoriów na Proxmox VE (Track A): KVM, LXC (nesting), ZFS/Ceph, SDN, GPU Passthrough, IaC. |
-| **[`architektura-vdi-opennebula`](https://github.com/wskz-devops-lab/architektura-vdi-opennebula)** | Publiczne | Suwerenna architektura chmurowa VDI na OpenNebula i AlmaLinux 9 (Track B): klonowanie CoW, orkiestracja Ansible/Terraform, portal laboratoryjny. |
-| **[`pakiet-red-teaming`](https://github.com/wskz-devops-lab/pakiet-red-teaming)** | Publiczne | Narzędzie automatyzacji audytu bezpieczeństwa, weryfikujące izolację wirtualizacji w 5 kluczowych filarach ochrony. |
-| **[`klaster-gpu-ai`](https://github.com/wskz-devops-lab/klaster-gpu-ai)** | Publiczne | Rozproszony klaster GPU AI i brama Campus AI Gateway (Ollama, LiteLLM, Open WebUI) [W rozwoju]. |
+| **[`materialy-dydaktyczne`](https://github.com/wskz-devops-lab/materialy-dydaktyczne)** | Publiczne | Dokumentacja techniczna w modelu Docs-as-Code ([MkDocs](https://wskz-devops-lab.github.io/materialy-dydaktyczne/)) — instrukcje startowe, poradniki i katalog projektów. |
+| **[`demo-cicd-actions`](https://github.com/wskz-devops-lab/demo-cicd-actions)** | Publiczne | Centrum CI/CD i DevSecOps: podstawy GitHub/Forgejo Actions, Cloudflare Workers oraz pełny projekt **`testy_bezpieczenstwa_aplikacji`** (SAST/DAST/SCA/SBOM, Distroless, przepływ `dev → main` z auto-rollbackiem). |
+| **[`architektura-proxmox`](https://github.com/wskz-devops-lab/architektura-proxmox)** | Dla członków koła | Uniwersalna architektura wirtualizacji, klastrów i laboratoriów na Proxmox VE (Track A): KVM, LXC (nesting), ZFS/Ceph, SDN, GPU Passthrough, IaC. |
+| **[`architektura-vdi-opennebula`](https://github.com/wskz-devops-lab/architektura-vdi-opennebula)** | Dla członków koła | Suwerenna architektura chmurowa VDI na OpenNebula i AlmaLinux 9 (Track B): klonowanie CoW, orkiestracja Ansible/Terraform, portal laboratoryjny. |
+| **[`pakiet-red-teaming`](https://github.com/wskz-devops-lab/pakiet-red-teaming)** | Dla członków koła | Narzędzie automatyzacji audytu bezpieczeństwa, weryfikujące izolację wirtualizacji w 5 kluczowych filarach ochrony. |
+| **[`klaster-gpu-ai`](https://github.com/wskz-devops-lab/klaster-gpu-ai)** | Dla członków koła | Rozproszony klaster GPU AI i brama Campus AI Gateway (Ollama, LiteLLM, Open WebUI). |
 
 ---
 
